@@ -1,6 +1,7 @@
 # JiangZhongYouStudio
 
-                             JiangZhongYouStudio魔法精灵
+                                                          JiangZhongYouStudio魔法精灵
+                                                          
 为防止和按键精灵冲突所以本工具名称为：JiangZhongYouStudio
 
 大家称呼它是魔法精灵习惯了也有人说是按键精灵的X64位版，怎么说都可以名字而已，但不我建议大家还叫它是按键精灵。因为按键精灵被风控的太严重了。

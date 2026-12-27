@@ -1,6 +1,6 @@
 # JiangZhongYouStudio
 
-                                                          JiangZhongYouStudio魔法精灵
+                                          JiangZhongYouStudio魔法精灵
                                                           
 为防止和按键精灵冲突所以本工具名称为：JiangZhongYouStudio
 
